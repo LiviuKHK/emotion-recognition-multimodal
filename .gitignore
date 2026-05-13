@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data (raw + processed)
+data/raw/
+data/processed/
+
+# Large models
+*.pkl
+
+# IDE
+.vscode/
+.idea/
